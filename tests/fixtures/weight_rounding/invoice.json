@@ -1,0 +1,41 @@
+{
+  "number": "EX-0001/2027",
+  "date": "2027-01-15",
+  "exporter": {
+    "name": "CALCADOS EXEMPLO LTDA",
+    "tax_id": "99.999.999/0001-91"
+  },
+  "buyer": {
+    "name": "SAMPLE FOOTWEAR IMPORTS LLC",
+    "country": "United States"
+  },
+  "incoterm": "FOB",
+  "currency": "USD",
+  "port_of_loading": "RIO GRANDE",
+  "freight": null,
+  "insurance": null,
+  "lines": [
+    {
+      "ncm": "64039990",
+      "description": "Women's leather boots",
+      "unit": "PR",
+      "quantity": "120",
+      "unit_price": "18.50",
+      "line_total": "2220.00"
+    },
+    {
+      "ncm": "64029990",
+      "description": "Women's synthetic sandals",
+      "unit": "PR",
+      "quantity": "60",
+      "unit_price": "11.25",
+      "line_total": "675.00"
+    }
+  ],
+  "totals": {
+    "amount": "2895.00",
+    "net_kg": "133",
+    "gross_kg": "164",
+    "packages": 15
+  }
+}

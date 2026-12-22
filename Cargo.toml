@@ -1,0 +1,26 @@
+[package]
+name = "comex-check"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.89"
+description = "Cross-checks the NF-e, Commercial Invoice and Packing List of an export shipment"
+license = "MIT"
+readme = "README.md"
+publish = false
+
+[dependencies]
+anyhow = "1.0.105"
+clap = { version = "4.6.10", features = ["derive"] }
+comfy-table = "8.0.1"
+csv = "1.4.0"
+roxmltree = "0.21.3"
+rusqlite = { version = "0.44.0", features = ["bundled"] }
+rust_decimal = "1.43.0"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+thiserror = "2.0.21"
+
+[dev-dependencies]
+assert_cmd = "2.2.2"
+predicates = "3.1.4"
+rust_decimal_macros = "1.40.0"

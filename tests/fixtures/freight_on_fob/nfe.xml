@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Fictional and incomplete on purpose: only the groups comex-check reads. -->
+<nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00">
+  <NFe>
+    <infNFe versao="4.00">
+      <emit>
+        <CNPJ>99999999000191</CNPJ>
+        <xNome>CALCADOS EXEMPLO LTDA</xNome>
+      </emit>
+      <dest>
+        <xNome>SAMPLE FOOTWEAR IMPORTS LLC</xNome>
+        <enderDest>
+          <xPais>ESTADOS UNIDOS</xPais>
+        </enderDest>
+      </dest>
+      <det nItem="1">
+        <prod>
+          <cProd>EX-001</cProd>
+          <xProd>BOTA FEMININA EM COURO</xProd>
+          <NCM>64039990</NCM>
+          <CFOP>7101</CFOP>
+          <uCom>PR</uCom>
+          <qCom>120.0000</qCom>
+        </prod>
+      </det>
+      <det nItem="2">
+        <prod>
+          <cProd>EX-002</cProd>
+          <xProd>SANDALIA FEMININA EM SINTETICO</xProd>
+          <NCM>64029990</NCM>
+          <CFOP>7101</CFOP>
+          <uCom>PR</uCom>
+          <qCom>60.0000</qCom>
+        </prod>
+      </det>
+      <transp>
+        <vol>
+          <qVol>15</qVol>
+          <esp>CAIXAS</esp>
+          <pesoL>132.500</pesoL>
+          <pesoB>164.150</pesoB>
+        </vol>
+      </transp>
+      <exporta>
+        <UFSaidaPais>RS</UFSaidaPais>
+        <xLocExporta>RIO GRANDE</xLocExporta>
+      </exporta>
+    </infNFe>
+  </NFe>
+</nfeProc>
